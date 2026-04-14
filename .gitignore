@@ -28,6 +28,7 @@ yarn-error.log
 !.vscode/extensions.json
 !.vscode/mcp.json
 .history/*
+"git.path": "C:\\Program Files\\Git\\bin\\git.exe"
 
 # Miscellaneous
 /.angular/cache
